@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虔念行修瑜伽学院 · 品牌标识</title>
+<meta name="description" content="虔念行修瑜伽学院 CHANNINE PRACTICE YOGA ACADEMY 院徽矢量档案：墨绿版与 2024 鲜绿版 .ai 源文件、色值、使用规范。">
+<style>
+  :root{
+    --ink:#1b211d;
+    --ink-soft:#5b6560;
+    --line:#e2e4df;
+    --paper:#fafaf7;
+    --card:#ffffff;
+    --green-deep:#083d21;
+    --green-vivid:#009944;
+    --radius:2px;
+    --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",SimSun,serif;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+
+  /* ===== 顶部导航（sticky，不用 fixed） ===== */
+  .nav{
+    position:sticky;top:0;z-index:20;
+    background:rgba(250,250,247,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:1080px;margin:0 auto;padding:14px 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:20px;
+  }
+  .nav-brand{font-family:var(--serif);font-size:15px;letter-spacing:.12em;}
+  .nav-links{display:flex;gap:22px;font-size:13px;}
+  .nav-links a{text-decoration:none;color:var(--ink-soft);transition:color .2s;}
+  .nav-links a:hover{color:var(--green-deep);}
+
+  /* ===== 通用容器 ===== */
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px;}
+  section{padding:72px 0;}
+  .eyebrow{
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--green-vivid);margin:0 0 14px;
+  }
+  h2{
+    font-family:var(--serif);font-weight:400;font-size:26px;
+    letter-spacing:.06em;margin:0 0 34px;padding-bottom:16px;
+    border-bottom:1px solid var(--line);
+  }
+
+  /* ===== Hero ===== */
+  .hero{padding:64px 0 48px;}
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;
+    gap:56px;align-items:center;
+  }
+  .hero h1{
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(30px,4.2vw,46px);
+    letter-spacing:.1em;line-height:1.35;margin:0 0 8px;
+  }
+  .hero-en{
+    font-size:12px;letter-spacing:.24em;color:var(--ink-soft);
+    text-transform:uppercase;margin:0 0 26px;
+  }
+  .hero p.lead{
+    font-size:15px;color:var(--ink-soft);max-width:34em;margin:0 0 30px;
+  }
+  .hero-meta{display:flex;gap:32px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;color:var(--ink-soft);}
+  .hero-meta span strong{display:block;font-family:var(--serif);font-size:15px;letter-spacing:.06em;color:var(--ink);font-weight:400;}
+  .seal-box{
+    background:var(--card);border:1px solid var(--line);
+    padding:34px;display:flex;align-items:center;justify-content:center;
+  }
+  .seal-box img{width:100%;max-width:360px;height:auto;display:block;}
+
+  /* ===== 两版 ===== */
+  .variants{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+  .vcard{
+    background:var(--card);border:1px solid var(--line);
+    display:flex;flex-direction:column;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .vcard:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(8,61,33,.07);}
+  .vcard-img{
+    padding:28px;display:flex;align-items:center;justify-content:center;
+    background:#fff;border-bottom:1px solid var(--line);min-height:340px;
+  }
+  .vcard-img img{width:100%;max-width:280px;height:auto;display:block;}
+  .vcard-body{padding:24px 26px 26px;}
+  .vcard-body h3{
+    font-family:var(--serif);font-weight:400;font-size:19px;
+    letter-spacing:.08em;margin:0 0 6px;
+  }
+  .vcard-body p.note{font-size:13px;color:var(--ink-soft);margin:0 0 18px;}
+  .swatch-line{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink-soft);letter-spacing:.06em;}
+  .dot{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.08);}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    margin-top:20px;padding:10px 18px;
+    background:var(--green-deep);color:#fff;text-decoration:none;
+    font-size:13px;letter-spacing:.1em;
+    border:1px solid var(--green-deep);transition:background .2s,border-color .2s;
+  }
+  .vcard:nth-child(2) .btn{background:var(--green-vivid);border-color:var(--green-vivid);}
+  .btn:hover{opacity:.88;}
+
+  /* ===== 用色 ===== */
+  .colors{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .chip-card{border:1px solid var(--line);background:var(--card);}
+  .chip-block{height:112px;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px 12px;}
+  .chip-block span{font-size:11px;letter-spacing:.08em;}
+  .chip-meta{padding:14px 16px;border-top:1px solid var(--line);}
+  .chip-meta strong{display:block;font-family:var(--serif);font-size:14px;letter-spacing:.06em;font-weight:400;}
+  .chip-meta code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:12px;color:var(--ink-soft);
+  }
+  .copy{cursor:pointer;border:0;background:none;padding:0 0 0 8px;color:var(--ink-soft);font-size:11px;letter-spacing:.08em;}
+
+  /* ===== 下载 ===== */
+  .dl-table{width:100%;border-collapse:collapse;font-size:14px;}
+  .dl-table th{
+    text-align:left;font-weight:400;font-size:11px;letter-spacing:.16em;
+    color:var(--ink-soft);text-transform:uppercase;
+    padding:0 12px 12px;border-bottom:1px solid var(--ink);
+  }
+  .dl-table td{padding:15px 12px;border-bottom:1px solid var(--line);vertical-align:middle;}
+  .dl-table td span.fname{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;}
+  .dl-table a{color:var(--green-deep);text-decoration:none;border-bottom:1px solid rgba(8,61,33,.28);}
+  .dl-table a:hover{border-bottom-color:var(--green-deep);}
+  .tag{
+    display:inline-block;font-size:10.5px;letter-spacing:.1em;
+    padding:2px 8px;border:1px solid var(--line);color:var(--ink-soft);
+  }
+
+  /* ===== 规范 ===== */
+  .rules{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+  .rule-col{background:var(--card);border:1px solid var(--line);padding:26px 28px;}
+  .rule-col h3{
+    font-family:var(--serif);font-weight:400;font-size:16px;
+    letter-spacing:.1em;margin:0 0 16px;padding-bottom:12px;
+    border-bottom:1px solid var(--line);
+  }
+  .rule-col ul{margin:0;padding-left:0;list-style:none;}
+  .rule-col li{
+    position:relative;padding-left:18px;margin-bottom:11px;
+    font-size:14px;color:var(--ink-soft);line-height:1.7;
+  }
+  .rule-col li::before{
+    content:"";position:absolute;left:0;top:.72em;
+    width:6px;height:1px;background:var(--green-vivid);
+  }
+  .rule-col.no li::before{background:#b9bdb7;}
+
+  /* ===== 版式 ===== */
+  .anatomy{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .anat{background:var(--card);padding:24px 22px;}
+  .anat em{
+    font-style:normal;font-family:var(--serif);
+    font-size:30px;color:#c9cec8;display:block;margin-bottom:10px;letter-spacing:.02em;
+  }
+  .anat strong{display:block;font-size:14px;letter-spacing:.06em;margin-bottom:6px;font-weight:500;}
+  .anat span{font-size:12.5px;color:var(--ink-soft);line-height:1.65;}
+
+  /* ===== 页脚 ===== */
+  footer{border-top:1px solid var(--line);padding:44px 0 64px;background:#f4f4f0;}
+  .foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;}
+  .foot-notice{max-width:56em;font-size:12px;color:var(--ink-soft);line-height:1.8;}
+  .foot-notice strong{color:var(--ink);font-weight:500;}
+  .foot-mark{font-family:var(--serif);font-size:13px;letter-spacing:.14em;color:var(--ink-soft);}
+
+  @media (max-width:860px){
+    .hero-grid,.variants,.rules{grid-template-columns:1fr;}
+    .colors{grid-template-columns:1fr;}
+    .anatomy{grid-template-columns:1fr 1fr;}
+    .nav-links{display:none;}
+    section{padding:52px 0;}
+    .vcard-img{min-height:260px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-brand"><span>虔念行修瑜伽学院</span></div>
+    <div class="nav-links">
+      <a href="#variants"><span>两版标识</span></a>
+      <a href="#colors"><span>用色</span></a>
+      <a href="#download"><span>下载</span></a>
+      <a href="#rules"><span>使用规范</span></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== 首屏 ===== -->
+<header class="hero wrap">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">Brand Identity</p>
+      <h1>虔念行修<br>瑜伽学院</h1>
+      <p class="hero-en">CHANNINE PRACTICE YOGA ACADEMY</p>
+      <p class="lead">圆形印章式组合标：外环中英文环绕，内圆为莲瓣托举主形，下接建院年份与书法体院名。此处归档院徽的两个官方矢量版本。</p>
+      <div class="hero-meta">
+        <span>成立<strong>SINCE 2017</strong></span>
+        <span>版本<strong>2</strong></span>
+        <span>格式<strong>.AI / PDF 兼容</strong></span>
+      </div>
+    </div>
+    <div class="seal-box">
+      <img src="assets/seal-deep.png" alt="虔念行修瑜伽学院院徽" width="360" height="307">
+    </div>
+  </div>
+</header>
+
+<!-- ===== 两版标识 ===== -->
+<section id="variants" class="wrap">
+  <h2>两版标识</h2>
+  <div class="variants">
+    <article class="vcard">
+      <div class="vcard-img"><img src="assets/preview-deep.png" alt="墨绿版院徽"></div>
+      <div class="vcard-body">
+        <h3>墨绿版 · 经典</h3>
+        <p class="note">深稳沉静，适合证书、印章、烫印与正式场合。</p>
+        <div class="swatch-line"><i class="dot" style="background:#083d21"></i><span>#083D21</span></div>
+        <a class="btn" href="assets/qiannian-logo-deep.ai" download>下载 .ai 矢量</a>
+      </div>
+    </article>
+    <article class="vcard">
+      <div class="vcard-img"><img src="assets/preview-vivid.png" alt="2024 鲜绿版院徽"></div>
+      <div class="vcard-body">
+        <h3>2024 鲜绿版</h3>
+        <p class="note">同版式调亮，屏幕与户外物料辨识度更高。</p>
+        <div class="swatch-line"><i class="dot" style="background:#009944"></i><span>#009944</span></div>
+        <a class="btn" href="assets/qiannian-logo-vivid.ai" download>下载 .ai 矢量</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 用色 ===== -->
+<section id="colors" class="wrap">
+  <h2>用色</h2>
+  <div class="colors">
+    <div class="chip-card">
+      <div class="chip-block" style="background:#083d21"><span style="color:#e6efe9">#083D21</span></div>
+      <div class="chip-meta">
+        <strong>墨绿 · 经典主色</strong>
+        <code>#083D21</code><button class="copy" data-hex="#083D21">复制</button>
+      </div>
+    </div>
+    <div class="chip-card">
+      <div class="chip-block" style="background:#009944"><span style="color:#eafaf1">#009944</span></div>
+      <div class="chip-meta">
+        <strong>鲜绿 · 2024 主色</strong>
+        <code>#009944</code><button class="copy" data-hex="#009944">复制</button>
+      </div>
+    </div>
+    <div class="chip-card">
+      <div class="chip-block" style="background:#ffffff;border-bottom:1px solid #e2e4df"><span style="color:#5b6560">#FFFFFF</span></div>
+      <div class="chip-meta">
+        <strong>底色</strong>
+        <code>#FFFFFF</code><button class="copy" data-hex="#FFFFFF">复制</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 版式 ===== -->
+<section class="wrap">
+  <h2>版式四层</h2>
+  <div class="anatomy">
+    <div class="anat"><em>01</em><strong>外环</strong><span>中文环绕于上，英文环绕于下，细双圈分隔。</span></div>
+    <div class="anat"><em>02</em><strong>内圆</strong><span>莲瓣托举主形，为院徽核心符号。</span></div>
+    <div class="anat"><em>03</em><strong>年份</strong><span>正中下方标注 SINCE 2017。</span></div>
+    <div class="anat"><em>04</em><strong>院名</strong><span>书法体全称，2024 版下附双横线。</span></div>
+  </div>
+</section>
+
+<!-- ===== 下载 ===== -->
+<section id="download" class="wrap">
+  <h2>文件下载</h2>
+  <table class="dl-table">
+    <thead>
+      <tr><th><span>文件</span></th><th><span>说明</span></th><th><span>大小</span></th><th><span>格式</span></th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="fname"><a href="assets/qiannian-logo-deep.ai" download>虔念行修瑜伽学院-logo-墨绿版.ai</a></span></td>
+        <td><span>院徽矢量源文件，PDF 兼容，可直接编辑路径</span></td>
+        <td><span>1.78 MB</span></td>
+        <td><span class="tag">AI</span></td>
+      </tr>
+      <tr>
+        <td><span class="fname"><a href="assets/qiannian-logo-vivid.ai" download>虔念行修瑜伽学院-logo-2024鲜绿版.ai</a></span></td>
+        <td><span>2024 改色版矢量源文件</span></td>
+        <td><span>1.39 MB</span></td>
+        <td><span class="tag">AI</span></td>
+      </tr>
+      <tr>
+        <td><span class="fname"><a href="assets/preview-deep.png" download>预览-墨绿版.png</a></span></td>
+        <td><span>180 dpi 位图预览</span></td>
+        <td><span>177 KB</span></td>
+        <td><span class="tag">PNG</span></td>
+      </tr>
+      <tr>
+        <td><span class="fname"><a href="assets/preview-vivid.png" download>预览-2024鲜绿版.png</a></span></td>
+        <td><span>180 dpi 位图预览</span></td>
+        <td><span>188 KB</span></td>
+        <td><span class="tag">PNG</span></td>
+      </tr>
+      <tr>
+        <td><span class="fname"><a href="assets/seal-2021.jpg" download>参考预览-院徽.jpg</a></span></td>
+        <td><span>2021 年旧导出图，仅院徽、无院名字样</span></td>
+        <td><span>1.92 MB</span></td>
+        <td><span class="tag">JPG</span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ===== 使用规范 ===== -->
+<section id="rules" class="wrap">
+  <h2>使用规范</h2>
+  <div class="rules">
+    <div class="rule-col">
+      <h3>宜</h3>
+      <ul>
+        <li>组合标整体等比缩放，外环与院名保持原有相对比例</li>
+        <li>证书、牌匾等正式物料用墨绿版</li>
+        <li>屏幕、户外、展会物料用 2024 鲜绿版</li>
+        <li>深底使用另出反白稿，保持图形笔画的通透</li>
+      </ul>
+    </div>
+    <div class="rule-col no">
+      <h3>忌</h3>
+      <ul>
+        <li>拆开外环中英文单独使用</li>
+        <li>直接反相原稿冒充反白稿</li>
+        <li>印刷直径小于 12 mm 仍用完整组合标</li>
+        <li>拉伸压扁、加描边或改色</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-notice">
+      <strong>权利声明</strong><br>
+      「虔念行修瑜伽学院」「CHANNINE PRACTICE YOGA ACADEMY」名称、院徽图形及本页全部文件，均为权利人所有的商标与品牌资产，保留一切权利。未经书面许可，不得复制、修改、再分发或用于商业标识。<br>
+      本页公开仅为品牌物料归档与协作便利，不构成任何使用授权。<br>
+      权利人：上海念虔文化传播有限公司
+    </div>
+    <div class="foot-mark"><span>SINCE 2017</span></div>
+  </div>
+</footer>
+
+<script>
+  // 色值复制
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var hex = btn.getAttribute('data-hex');
+      var done = function(){ btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = '复制'; }, 1400); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(hex).then(done).catch(function(){ fallback(hex, done); });
+      } else {
+        fallback(hex, done);
+      }
+    });
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e) {}
+    document.body.removeChild(ta);
+  }
+</script>
+</body>
+</html>
