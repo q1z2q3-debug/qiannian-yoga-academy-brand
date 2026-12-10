@@ -2,6 +2,8 @@
 
 **CHANNINE PRACTICE YOGA ACADEMY** ｜ 成立 SINCE 2017
 
+> 品牌页（在线浏览与下载）：https://q1z2q3-debug.github.io/qiannian-yoga-academy-brand/
+
 本院徽为圆形印章式组合标：外环中英文环绕（中文「虔念行修瑜伽学院」／英文「CHANNINE PRACTICE YOGA ACADEMY」），内圆为莲瓣与主形构成的核心符号，下方接「SINCE 2017」与书法体院名。
 
 ## 文件
