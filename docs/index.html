@@ -1,396 +1,706 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>虔念行修瑜伽学院 · 品牌标识</title>
-<meta name="description" content="虔念行修瑜伽学院 CHANNINE PRACTICE YOGA ACADEMY 院徽矢量档案：墨绿版与 2024 鲜绿版 .ai 源文件、色值、使用规范。">
+<title>虔念 · 品牌资产库｜标识与商标</title>
+<meta name="description" content="上海念虔文化传播有限公司旗下 16 个品牌标识矢量档案与 33 件注册商标证书。">
 <style>
-  :root{
-    --ink:#1b211d;
-    --ink-soft:#5b6560;
-    --line:#e2e4df;
-    --paper:#fafaf7;
-    --card:#ffffff;
-    --green-deep:#083d21;
-    --green-vivid:#009944;
-    --radius:2px;
-    --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
-    --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",SimSun,serif;
+  :root {
+    --ink:#1b1a17; --bg:#f8f6f1; --deep:#083D21; --vivid:#009944;
+    --line:#e3ded2; --muted:#7c7668; --card:#fff;
   }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--sans);
-    font-size:16px;
-    line-height:1.75;
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body {
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
     -webkit-font-smoothing:antialiased;
   }
-  a{color:inherit;}
+  h1,h2,h3,.serif { font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif; }
+  a { color:var(--deep); }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 24px; }
 
-  /* ===== 顶部导航（sticky，不用 fixed） ===== */
-  .nav{
-    position:sticky;top:0;z-index:20;
-    background:rgba(250,250,247,.88);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
+  header.top {
+    position:sticky; top:0; z-index:20; background:rgba(248,246,241,.92);
+    backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
   }
-  .nav-inner{
-    max-width:1080px;margin:0 auto;padding:14px 28px;
-    display:flex;align-items:center;justify-content:space-between;gap:20px;
-  }
-  .nav-brand{font-family:var(--serif);font-size:15px;letter-spacing:.12em;}
-  .nav-links{display:flex;gap:22px;font-size:13px;}
-  .nav-links a{text-decoration:none;color:var(--ink-soft);transition:color .2s;}
-  .nav-links a:hover{color:var(--green-deep);}
+  header.top .wrap { display:flex; align-items:center; gap:24px; height:60px; }
+  .brandmark { display:flex; align-items:center; gap:10px; font-weight:600; letter-spacing:.06em; }
+  .brandmark .dot { width:10px; height:10px; border-radius:50%; background:var(--deep); }
+  nav { margin-left:auto; display:flex; gap:22px; font-size:14px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--deep); }
 
-  /* ===== 通用容器 ===== */
-  .wrap{max-width:1080px;margin:0 auto;padding:0 28px;}
-  section{padding:72px 0;}
-  .eyebrow{
-    font-size:11px;letter-spacing:.28em;text-transform:uppercase;
-    color:var(--green-vivid);margin:0 0 14px;
-  }
-  h2{
-    font-family:var(--serif);font-weight:400;font-size:26px;
-    letter-spacing:.06em;margin:0 0 34px;padding-bottom:16px;
-    border-bottom:1px solid var(--line);
-  }
+  .hero { padding:76px 0 40px; border-bottom:1px solid var(--line); }
+  .hero .kicker { font-size:13px; letter-spacing:.24em; color:var(--muted); text-transform:uppercase; }
+  .hero h1 { font-size:clamp(34px,5vw,54px); line-height:1.18; margin:16px 0 10px; letter-spacing:.02em; }
+  .hero .lede { font-size:17px; color:#4a463d; max-width:660px; }
+  .stats { display:flex; gap:44px; margin-top:36px; flex-wrap:wrap; }
+  .stats div span { display:block; font-family:inherit; }
+  .stats b { font-size:34px; font-weight:600; color:var(--deep); line-height:1.1; }
+  .stats em { font-style:normal; font-size:13px; color:var(--muted); letter-spacing:.1em; }
 
-  /* ===== Hero ===== */
-  .hero{padding:64px 0 48px;}
-  .hero-grid{
-    display:grid;grid-template-columns:1.05fr .95fr;
-    gap:56px;align-items:center;
-  }
-  .hero h1{
-    font-family:var(--serif);font-weight:400;
-    font-size:clamp(30px,4.2vw,46px);
-    letter-spacing:.1em;line-height:1.35;margin:0 0 8px;
-  }
-  .hero-en{
-    font-size:12px;letter-spacing:.24em;color:var(--ink-soft);
-    text-transform:uppercase;margin:0 0 26px;
-  }
-  .hero p.lead{
-    font-size:15px;color:var(--ink-soft);max-width:34em;margin:0 0 30px;
-  }
-  .hero-meta{display:flex;gap:32px;flex-wrap:wrap;font-size:12px;letter-spacing:.1em;color:var(--ink-soft);}
-  .hero-meta span strong{display:block;font-family:var(--serif);font-size:15px;letter-spacing:.06em;color:var(--ink);font-weight:400;}
-  .seal-box{
-    background:var(--card);border:1px solid var(--line);
-    padding:34px;display:flex;align-items:center;justify-content:center;
-  }
-  .seal-box img{width:100%;max-width:360px;height:auto;display:block;}
+  section { padding:64px 0; border-bottom:1px solid var(--line); }
+  .sec-head { display:flex; align-items:baseline; gap:16px; margin-bottom:28px; flex-wrap:wrap; }
+  .sec-head h2 { font-size:27px; margin:0; letter-spacing:.03em; }
+  .sec-head p { margin:0; color:var(--muted); font-size:14px; }
 
-  /* ===== 两版 ===== */
-  .variants{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
-  .vcard{
-    background:var(--card);border:1px solid var(--line);
-    display:flex;flex-direction:column;
-    transition:transform .25s ease, box-shadow .25s ease;
-  }
-  .vcard:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(8,61,33,.07);}
-  .vcard-img{
-    padding:28px;display:flex;align-items:center;justify-content:center;
-    background:#fff;border-bottom:1px solid var(--line);min-height:340px;
-  }
-  .vcard-img img{width:100%;max-width:280px;height:auto;display:block;}
-  .vcard-body{padding:24px 26px 26px;}
-  .vcard-body h3{
-    font-family:var(--serif);font-weight:400;font-size:19px;
-    letter-spacing:.08em;margin:0 0 6px;
-  }
-  .vcard-body p.note{font-size:13px;color:var(--ink-soft);margin:0 0 18px;}
-  .swatch-line{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink-soft);letter-spacing:.06em;}
-  .dot{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.08);}
-  .btn{
-    display:inline-flex;align-items:center;gap:8px;
-    margin-top:20px;padding:10px 18px;
-    background:var(--green-deep);color:#fff;text-decoration:none;
-    font-size:13px;letter-spacing:.1em;
-    border:1px solid var(--green-deep);transition:background .2s,border-color .2s;
-  }
-  .vcard:nth-child(2) .btn{background:var(--green-vivid);border-color:var(--green-vivid);}
-  .btn:hover{opacity:.88;}
+  /* 主品牌 */
+  .academy { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+  .academy figure { margin:0; background:#fff; border:1px solid var(--line); border-radius:4px; padding:26px; text-align:center; }
+  .academy img { max-width:100%; height:300px; object-fit:contain; }
+  .academy figcaption { font-size:13px; color:var(--muted); margin-top:14px; letter-spacing:.04em; }
+  .academy figcaption b { color:var(--ink); font-weight:600; }
 
-  /* ===== 用色 ===== */
-  .colors{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-  .chip-card{border:1px solid var(--line);background:var(--card);}
-  .chip-block{height:112px;display:flex;align-items:flex-end;justify-content:flex-end;padding:10px 12px;}
-  .chip-block span{font-size:11px;letter-spacing:.08em;}
-  .chip-meta{padding:14px 16px;border-top:1px solid var(--line);}
-  .chip-meta strong{display:block;font-family:var(--serif);font-size:14px;letter-spacing:.06em;font-weight:400;}
-  .chip-meta code{
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:12px;color:var(--ink-soft);
-  }
-  .copy{cursor:pointer;border:0;background:none;padding:0 0 0 8px;color:var(--ink-soft);font-size:11px;letter-spacing:.08em;}
+  /* 卡片网格 */
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(268px,1fr)); gap:22px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:4px; display:flex; flex-direction:column; transition:box-shadow .25s, transform .25s; }
+  .card:hover { box-shadow:0 10px 30px rgba(8,61,33,.08); transform:translateY(-2px); }
+  .card-img { height:190px; display:flex; align-items:center; justify-content:center; padding:20px; border-bottom:1px solid var(--line); background:#fff; }
+  .card-img img { max-width:100%; max-height:100%; object-fit:contain; }
+  .card-body { padding:18px 18px 20px; }
+  .role { font-size:11px; letter-spacing:.16em; color:var(--muted); margin:0 0 6px; text-transform:uppercase; }
+  .card h3 { margin:0; font-size:21px; letter-spacing:.03em; }
+  .en { margin:2px 0 10px; font-size:12px; letter-spacing:.1em; color:var(--muted); }
+  .note { margin:0 0 14px; font-size:13.5px; color:#55504a; line-height:1.7; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; font:inherit; font-size:11.5px; letter-spacing:.03em;
+          color:var(--muted); background:#faf9f5; border:1px solid var(--line); border-radius:2px; padding:3px 7px; cursor:pointer; }
+  .chip:hover { color:var(--ink); }
+  .chip i { width:11px; height:11px; border-radius:50%; display:block; border:1px solid rgba(0,0,0,.08); }
+  .dls { display:flex; flex-wrap:wrap; gap:8px; }
+  .dl { font-size:13px; text-decoration:none; color:#fff; background:var(--deep); border-radius:2px; padding:7px 12px; letter-spacing:.02em; }
+  .dl:hover { background:#0b5230; }
 
-  /* ===== 下载 ===== */
-  .dl-table{width:100%;border-collapse:collapse;font-size:14px;}
-  .dl-table th{
-    text-align:left;font-weight:400;font-size:11px;letter-spacing:.16em;
-    color:var(--ink-soft);text-transform:uppercase;
-    padding:0 12px 12px;border-bottom:1px solid var(--ink);
-  }
-  .dl-table td{padding:15px 12px;border-bottom:1px solid var(--line);vertical-align:middle;}
-  .dl-table td span.fname{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;}
-  .dl-table a{color:var(--green-deep);text-decoration:none;border-bottom:1px solid rgba(8,61,33,.28);}
-  .dl-table a:hover{border-bottom-color:var(--green-deep);}
-  .tag{
-    display:inline-block;font-size:10.5px;letter-spacing:.1em;
-    padding:2px 8px;border:1px solid var(--line);color:var(--ink-soft);
-  }
+  /* 商标表 */
+  .toolbar { display:flex; gap:12px; align-items:center; margin-bottom:18px; flex-wrap:wrap; }
+  .toolbar input { flex:1 1 260px; padding:9px 12px; border:1px solid var(--line); border-radius:3px; background:#fff; font:inherit; font-size:14px; }
+  .toolbar span { font-size:13px; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }
+  th { text-align:left; font-size:11.5px; letter-spacing:.14em; color:var(--muted); font-weight:500; text-transform:uppercase;
+        padding:11px 12px; border-bottom:1px solid var(--line); background:#fbfaf6; }
+  td { padding:9px 12px; border-bottom:1px solid #f0ede4; font-size:14px; vertical-align:middle; }
+  tr:last-child td { border-bottom:none; }
+  td.th { width:78px; }
+  td.th img { width:64px; display:block; border:1px solid var(--line); }
+  td.nm { font-weight:600; }
+  td.cls, td.reg, td.dt { color:#55504a; font-variant-numeric:tabular-nums; }
+  .mini { font-size:12px; text-decoration:none; color:var(--deep); border:1px solid #c9d6cc; border-radius:2px; padding:3px 8px; white-space:nowrap; }
+  .mini:hover { background:#f1f6f2; }
+  .mini.ghost { color:var(--muted); border-color:var(--line); }
+  .none, .dash { color:#c2bcae; font-size:13px; }
 
-  /* ===== 规范 ===== */
-  .rules{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
-  .rule-col{background:var(--card);border:1px solid var(--line);padding:26px 28px;}
-  .rule-col h3{
-    font-family:var(--serif);font-weight:400;font-size:16px;
-    letter-spacing:.1em;margin:0 0 16px;padding-bottom:12px;
-    border-bottom:1px solid var(--line);
-  }
-  .rule-col ul{margin:0;padding-left:0;list-style:none;}
-  .rule-col li{
-    position:relative;padding-left:18px;margin-bottom:11px;
-    font-size:14px;color:var(--ink-soft);line-height:1.7;
-  }
-  .rule-col li::before{
-    content:"";position:absolute;left:0;top:.72em;
-    width:6px;height:1px;background:var(--green-vivid);
-  }
-  .rule-col.no li::before{background:#b9bdb7;}
+  /* 规范 */
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:34px; }
+  .rule h3 { font-size:16px; margin:0 0 10px; letter-spacing:.04em; }
+  ul { margin:0; padding-left:18px; }
+  li { margin:6px 0; font-size:14px; color:#4a463d; }
+  .yes li::marker { color:var(--vivid); }
+  .no li::marker { color:#c0392b; }
 
-  /* ===== 版式 ===== */
-  .anatomy{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
-  .anat{background:var(--card);padding:24px 22px;}
-  .anat em{
-    font-style:normal;font-family:var(--serif);
-    font-size:30px;color:#c9cec8;display:block;margin-bottom:10px;letter-spacing:.02em;
-  }
-  .anat strong{display:block;font-size:14px;letter-spacing:.06em;margin-bottom:6px;font-weight:500;}
-  .anat span{font-size:12.5px;color:var(--ink-soft);line-height:1.65;}
+  footer { padding:52px 0 72px; font-size:13px; color:var(--muted); }
+  footer b { color:var(--ink); font-weight:600; }
+  .toast { position:fixed; left:50%; bottom:34px; transform:translateX(-50%) translateY(12px); background:var(--deep); color:#fff;
+            font-size:13px; padding:9px 18px; border-radius:3px; opacity:0; pointer-events:none; transition:.25s; }
+  .toast.on { opacity:1; transform:translateX(-50%) translateY(0); }
 
-  /* ===== 页脚 ===== */
-  footer{border-top:1px solid var(--line);padding:44px 0 64px;background:#f4f4f0;}
-  .foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;}
-  .foot-notice{max-width:56em;font-size:12px;color:var(--ink-soft);line-height:1.8;}
-  .foot-notice strong{color:var(--ink);font-weight:500;}
-  .foot-mark{font-family:var(--serif);font-size:13px;letter-spacing:.14em;color:var(--ink-soft);}
-
-  @media (max-width:860px){
-    .hero-grid,.variants,.rules{grid-template-columns:1fr;}
-    .colors{grid-template-columns:1fr;}
-    .anatomy{grid-template-columns:1fr 1fr;}
-    .nav-links{display:none;}
-    section{padding:52px 0;}
-    .vcard-img{min-height:260px;}
+  @media (max-width:820px) {
+    .academy, .two { grid-template-columns:1fr; }
+    nav { gap:14px; font-size:13px; }
+    .stats { gap:26px; }
+    td.dt, th:nth-child(5) { display:none; }
   }
 </style>
 </head>
 <body>
 
-<!-- ===== 导航 ===== -->
-<nav class="nav">
-  <div class="nav-inner">
-    <div class="nav-brand"><span>虔念行修瑜伽学院</span></div>
-    <div class="nav-links">
-      <a href="#variants"><span>两版标识</span></a>
-      <a href="#colors"><span>用色</span></a>
-      <a href="#download"><span>下载</span></a>
-      <a href="#rules"><span>使用规范</span></a>
-    </div>
-  </div>
-</nav>
-
-<!-- ===== 首屏 ===== -->
-<header class="hero wrap">
-  <div class="hero-grid">
-    <div>
-      <p class="eyebrow">Brand Identity</p>
-      <h1>虔念行修<br>瑜伽学院</h1>
-      <p class="hero-en">CHANNINE PRACTICE YOGA ACADEMY</p>
-      <p class="lead">圆形印章式组合标：外环中英文环绕，内圆为莲瓣托举主形，下接建院年份与书法体院名。此处归档院徽的两个官方矢量版本。</p>
-      <div class="hero-meta">
-        <span>成立<strong>SINCE 2017</strong></span>
-        <span>版本<strong>2</strong></span>
-        <span>格式<strong>.AI / PDF 兼容</strong></span>
-      </div>
-    </div>
-    <div class="seal-box">
-      <img src="assets/seal-deep.png" alt="虔念行修瑜伽学院院徽" width="360" height="307">
-    </div>
+<header class="top">
+  <div class="wrap">
+    <div class="brandmark"><span class="dot"></span>虔念 · 品牌资产库</div>
+    <nav>
+      <a href="#academy">主品牌</a>
+      <a href="#brands">子品牌</a>
+      <a href="#trademark">商标</a>
+      <a href="#rules">规范</a>
+    </nav>
   </div>
 </header>
 
-<!-- ===== 两版标识 ===== -->
-<section id="variants" class="wrap">
-  <h2>两版标识</h2>
-  <div class="variants">
-    <article class="vcard">
-      <div class="vcard-img"><img src="assets/preview-deep.png" alt="墨绿版院徽"></div>
-      <div class="vcard-body">
-        <h3>墨绿版 · 经典</h3>
-        <p class="note">深稳沉静，适合证书、印章、烫印与正式场合。</p>
-        <div class="swatch-line"><i class="dot" style="background:#083d21"></i><span>#083D21</span></div>
-        <a class="btn" href="assets/qiannian-logo-deep.ai" download>下载 .ai 矢量</a>
-      </div>
-    </article>
-    <article class="vcard">
-      <div class="vcard-img"><img src="assets/preview-vivid.png" alt="2024 鲜绿版院徽"></div>
-      <div class="vcard-body">
-        <h3>2024 鲜绿版</h3>
-        <p class="note">同版式调亮，屏幕与户外物料辨识度更高。</p>
-        <div class="swatch-line"><i class="dot" style="background:#009944"></i><span>#009944</span></div>
-        <a class="btn" href="assets/qiannian-logo-vivid.ai" download>下载 .ai 矢量</a>
-      </div>
-    </article>
+<div class="wrap hero">
+  <p class="kicker">Channine Brand Assets</p>
+  <h1>十六个标识，<br>三十三件商标。</h1>
+  <p class="lede">上海念虔文化传播有限公司及其关联主体的品牌矢量档案。全部标识为 Illustrator 原生 .ai 文件，色值取自矢量填充本身；商标部分收录国家知识产权局签发的注册证与变更证明。</p>
+  <div class="stats">
+    <div><b>16</b><em>品牌标识</em></div>
+    <div><b>33</b><em>注册商标</em></div>
+    <div><b>21</b><em>注册证原件</em></div>
+    <div><b>2</b><em>院徽版本</em></div>
+  </div>
+</div>
+
+<section id="academy">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>主品牌 · 虔念行修瑜伽学院</h2>
+      <p>墨绿为常态版，鲜绿为 2024 年度版</p>
+    </div>
+    <div class="academy">
+      <figure>
+        <img src="assets/seal-deep.png" alt="虔念行修瑜伽学院院徽 · 墨绿版">
+        <figcaption><b>墨绿版</b>　#083D21　1.78 MB　<a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/%E8%99%94%E5%BF%B5%E8%A1%8C%E4%BF%AE%E7%91%9C%E4%BC%BD%E5%AD%A6%E9%99%A2-logo-%E5%A2%A8%E7%BB%BF%E7%89%88.ai" data-local="../logo/虔念行修瑜伽学院-logo-墨绿版.ai">下载 .ai</a></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/preview-vivid.png" alt="虔念行修瑜伽学院院徽 · 2024 鲜绿版">
+        <figcaption><b>2024 鲜绿版</b>　#009944　1.39 MB　<a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/%E8%99%94%E5%BF%B5%E8%A1%8C%E4%BF%AE%E7%91%9C%E4%BC%BD%E5%AD%A6%E9%99%A2-logo-2024%E9%B2%9C%E7%BB%BF%E7%89%88.ai" data-local="../logo/虔念行修瑜伽学院-logo-2024鲜绿版.ai">下载 .ai</a></figcaption>
+      </figure>
+    </div>
+    <p style="font-size:14px;color:#55504a;margin-top:26px;max-width:760px">
+      版式为四层：外环中英文环绕（CHANNINE PRACTICE YOGA ACADEMY）→ 内圆莲瓣主形 → SINCE 2017 → 书法体院名。2024 版在院名下加双横线，其余结构不变，两版可互为替换而不破坏版式。
+    </p>
   </div>
 </section>
 
-<!-- ===== 用色 ===== -->
-<section id="colors" class="wrap">
-  <h2>用色</h2>
-  <div class="colors">
-    <div class="chip-card">
-      <div class="chip-block" style="background:#083d21"><span style="color:#e6efe9">#083D21</span></div>
-      <div class="chip-meta">
-        <strong>墨绿 · 经典主色</strong>
-        <code>#083D21</code><button class="copy" data-hex="#083D21">复制</button>
-      </div>
+<section id="brands">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>子品牌矩阵</h2>
+      <p>点击色块可复制色值；每张卡附 .ai 源文件</p>
     </div>
-    <div class="chip-card">
-      <div class="chip-block" style="background:#009944"><span style="color:#eafaf1">#009944</span></div>
-      <div class="chip-meta">
-        <strong>鲜绿 · 2024 主色</strong>
-        <code>#009944</code><button class="copy" data-hex="#009944">复制</button>
-      </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/chanyoga.png" alt="虔瑜伽 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">瑜伽馆 · 主标识</p>
+          <h3>虔瑜伽</h3>
+          <p class="en">CHAN YOGA</p>
+          <p class="note">水滴合掌形单体图形，黑/白双版，可单独使用。</p>
+          <div class="chips"><button class="chip" data-c="#353131"><i style="background:#353131"></i>墨黑 #353131</button><button class="chip" data-c="#083D21"><i style="background:#083D21"></i>深绿 #083D21</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/chanyoga.ai" data-local="../logo/chanyoga.ai">图形标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/chanyoga-badge.png" alt="虔瑜伽 · 圆徽版 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">瑜伽馆 · 徽章组合</p>
+          <h3>虔瑜伽 · 圆徽版</h3>
+          <p class="en">CHANYOGA</p>
+          <p class="note">环形徽章 + 英文字标，适合门店铭牌、证书与织唛。</p>
+          <div class="chips"><button class="chip" data-c="#083D21"><i style="background:#083D21"></i>深绿 #083D21</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/chanyoga-badge.ai" data-local="../logo/chanyoga-badge.ai">圆徽组合标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/janine.png" alt="简念颂钵音疗中心 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">颂钵音疗 · 主标识</p>
+          <h3>简念颂钵音疗中心</h3>
+          <p class="en">JANINE</p>
+          <p class="note">圆环内一笔人形与声波，下缀「简念颂钵音疗中心」，蓝朱双色。</p>
+          <div class="chips"><button class="chip" data-c="#1A6EB7"><i style="background:#1A6EB7"></i>静蓝 #1A6EB7</button><button class="chip" data-c="#E83E2E"><i style="background:#E83E2E"></i>朱红 #E83E2E</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/janine.ai" data-local="../logo/janine.ai">主标 5.0 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/janine-script.png" alt="简念 · 手写标 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">颂钵音疗 · 英文手写</p>
+          <h3>简念 · 手写标</h3>
+          <p class="en">Janine 简念</p>
+          <p class="note">Janine 手写体 + 简念，用于联名、周边与轻量场景。</p>
+          <div class="chips"><button class="chip" data-c="#000000"><i style="background:#000000"></i>墨黑 #000000</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/janine-script.ai" data-local="../logo/janine-script.ai">手写标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/xinshe.png" alt="虔念心舍 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">空间 · 会所</p>
+          <h3>虔念心舍</h3>
+          <p class="en">CHANNINE INNER CASTLE</p>
+          <p class="note">棕金圆徽 + 四方格「虔瑜伽 / 简念颂钵 / 心灵成长 / 共心舍」。</p>
+          <div class="chips"><button class="chip" data-c="#804F22"><i style="background:#804F22"></i>棕金 #804F22</button><button class="chip" data-c="#231816"><i style="background:#231816"></i>墨 #231816</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/xinshe.ai" data-local="../logo/xinshe.ai">组合标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/danqian.png" alt="澹虔信息 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">科技主体</p>
+          <h3>澹虔信息</h3>
+          <p class="en">DANQIAN INTECH</p>
+          <p class="note">双折面字母 D 形，深绿主体 + 洋红支点。</p>
+          <div class="chips"><button class="chip" data-c="#063D21"><i style="background:#063D21"></i>深绿 #063D21</button><button class="chip" data-c="#D52245"><i style="background:#D52245"></i>洋红 #D52245</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/danqian.ai" data-local="../logo/danqian.ai">主标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/danqian-square.png" alt="澹虔信息 · 方版 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">科技主体 · 方形</p>
+          <h3>澹虔信息 · 方版</h3>
+          <p class="en">DANQIAN INTECH</p>
+          <p class="note">方形安全区版本，用于头像与 App 图标。</p>
+          <div class="chips"><button class="chip" data-c="#063D21"><i style="background:#063D21"></i>深绿 #063D21</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/danqian-square.ai" data-local="../logo/danqian-square.ai">方版 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/nianqian.png" alt="念虔文化 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">文化传播主体</p>
+          <h3>念虔文化</h3>
+          <p class="en">NINECHAN</p>
+          <p class="note">红环三色树形，寓意整合全球优秀文化资源。</p>
+          <div class="chips"><button class="chip" data-c="#E60019"><i style="background:#E60019"></i>正红 #E60019</button><button class="chip" data-c="#009D42"><i style="background:#009D42"></i>翠绿 #009D42</button><button class="chip" data-c="#406CB4"><i style="background:#406CB4"></i>青蓝 #406CB4</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/nianqian.ai" data-local="../logo/nianqian.ai">主标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/qianchuang.png" alt="虔创文化 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">创意厂牌</p>
+          <h3>虔创文化</h3>
+          <p class="en">QIANCHUANG</p>
+          <p class="note">红蓝双色带交织的无限结，取自哲思图谱。</p>
+          <div class="chips"><button class="chip" data-c="#1A4B9E"><i style="background:#1A4B9E"></i>群青 #1A4B9E</button><button class="chip" data-c="#E60027"><i style="background:#E60027"></i>正红 #E60027</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/qianchuang.ai" data-local="../logo/qianchuang.ai">主标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/chansongshu.png" alt="禅颂塾 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">修习空间</p>
+          <h3>禅颂塾</h3>
+          <p class="en">CHANSONG SHU</p>
+          <p class="note">打坐人形 + 三字榜书，朱红点作息。源文件名为「心塾.ai」。</p>
+          <div class="chips"><button class="chip" data-c="#231816"><i style="background:#231816"></i>墨 #231816</button><button class="chip" data-c="#E60013"><i style="background:#E60013"></i>朱 #E60013</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/chansongshu.ai" data-local="../logo/chansongshu.ai">主标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/chanyi.png" alt="禅兿 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">艺术线</p>
+          <h3>禅兿</h3>
+          <p class="en">channe</p>
+          <p class="note">虔、禅、藝三字与 channe 手写体交叠。</p>
+          <div class="chips"><button class="chip" data-c="#B4811D"><i style="background:#B4811D"></i>赭金 #B4811D</button><button class="chip" data-c="#231816"><i style="background:#231816"></i>墨 #231816</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/chanyi.ai" data-local="../logo/chanyi.ai">主标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/runzeshuo.png" alt="润泽说 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">内容 IP</p>
+          <h3>润泽说</h3>
+          <p class="en">颂钵 · 智慧 · 禅坐</p>
+          <p class="note">竖版绿底字标，MICROWISHKING 英文尾注，用于专栏与课程封面。</p>
+          <div class="chips"><button class="chip" data-c="#31991C"><i style="background:#31991C"></i>草绿 #31991C</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/runzeshuo.ai" data-local="../logo/runzeshuo.ai">主视觉 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/shangxiyuan.png" alt="虔念商习院 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">商学教育</p>
+          <h3>虔念商习院</h3>
+          <p class="en">CHANNINE BUSINESS TRAINING SCHOOL</p>
+          <p class="note">藏青圆徽，中英环绕，内嵌水滴主形。</p>
+          <div class="chips"><button class="chip" data-c="#1D2A75"><i style="background:#1D2A75"></i>藏青 #1D2A75</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/shangxiyuan.ai" data-local="../logo/shangxiyuan.ai">主标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/lvxiu.png" alt="虔念旅修俱乐部 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">旅修社群</p>
+          <h3>虔念旅修俱乐部</h3>
+          <p class="en">Channine Travel Club</p>
+          <p class="note">圆徽纪年 2018，下缀中英双行。</p>
+          <div class="chips"><button class="chip" data-c="#1D2A75"><i style="background:#1D2A75"></i>藏青 #1D2A75</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/lvxiu.ai" data-local="../logo/lvxiu.ai">主标 .ai</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="assets/brands/qianlu.png" alt="虔鹿 标识" loading="lazy"></div>
+        <div class="card-body">
+          <p class="role">产品线</p>
+          <h3>虔鹿</h3>
+          <p class="en">CHANNINE</p>
+          <p class="note">「虔鹿」榜书 + CHANNINE 英文，第 12 类已注册。</p>
+          <div class="chips"><button class="chip" data-c="#000000"><i style="background:#000000"></i>墨黑 #000000</button></div>
+          <div class="dls"><a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/logo/qianlu.ai" data-local="../logo/qianlu.ai">主标 .ai</a></div>
+        </div>
+      </article>
     </div>
-    <div class="chip-card">
-      <div class="chip-block" style="background:#ffffff;border-bottom:1px solid #e2e4df"><span style="color:#5b6560">#FFFFFF</span></div>
-      <div class="chip-meta">
-        <strong>底色</strong>
-        <code>#FFFFFF</code><button class="copy" data-hex="#FFFFFF">复制</button>
+  </div>
+</section>
+
+<section id="trademark">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>注册商标</h2>
+      <p>共 33 件，其中 21 件存有注册证原件，12 件仅存变更证明</p>
+    </div>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="按商标名、注册号或类别筛选，例如 简念 / 37966528 / 41">
+      <span id="cnt">共 33 件</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>证书</th><th>商标</th><th>类别</th><th>注册号</th><th>有效期至</th><th>文件</th></tr>
+      </thead>
+      <tbody id="tb">
+      <tr data-k="channine 29727364 41">
+        <td class="th"><img src="assets/tm/29727364.jpg" alt="channine 商标注册证" loading="lazy"></td>
+        <td class="nm">channine</td>
+        <td class="cls">41</td>
+        <td class="reg">29727364</td>
+        <td class="dt">2029-04-13</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC41%E7%B1%BB-channine-29727364.pdf" data-local="../trademark/注册证/第41类-channine-29727364.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC41%E7%B1%BB-channine-29727364-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第41类-channine-29727364-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 29731183 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">29731183</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-29731183-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-29731183-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="图形 · 篆虔 29734709 16/35/41">
+        <td class="th"><img src="assets/tm/29734709.jpg" alt="图形 · 篆虔 商标注册证" loading="lazy"></td>
+        <td class="nm">图形 · 篆虔</td>
+        <td class="cls">16/35/41</td>
+        <td class="reg">29734709</td>
+        <td class="dt">2029-03-27</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC16%C2%B735%C2%B741%E7%B1%BB-%E5%9B%BE%E5%BD%A2%C2%B7%E7%AF%86%E8%99%94-29734709.pdf" data-local="../trademark/注册证/第16·35·41类-图形·篆虔-29734709.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC16%C2%B735%C2%B741%E7%B1%BB-%E5%9B%BE%E5%BD%A2%C2%B7%E7%AF%86%E8%99%94-29734709-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第16·35·41类-图形·篆虔-29734709-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="虔念 29737718 16/35/41">
+        <td class="th"><img src="assets/tm/29737718.jpg" alt="虔念 商标注册证" loading="lazy"></td>
+        <td class="nm">虔念</td>
+        <td class="cls">16/35/41</td>
+        <td class="reg">29737718</td>
+        <td class="dt">2029-04-20</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC16%C2%B735%C2%B741%E7%B1%BB-%E8%99%94%E5%BF%B5-29737718.pdf" data-local="../trademark/注册证/第16·35·41类-虔念-29737718.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC16%C2%B735%C2%B741%E7%B1%BB-%E8%99%94%E5%BF%B5-29737718-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第16·35·41类-虔念-29737718-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="雅虔 31890869 12">
+        <td class="th"><img src="assets/tm/31890869.jpg" alt="雅虔 商标注册证" loading="lazy"></td>
+        <td class="nm">雅虔</td>
+        <td class="cls">12</td>
+        <td class="reg">31890869</td>
+        <td class="dt">2029-04-06</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC12%E7%B1%BB-%E9%9B%85%E8%99%94-31890869.pdf" data-local="../trademark/注册证/第12类-雅虔-31890869.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC12%E7%B1%BB-%E9%9B%85%E8%99%94-31890869-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第12类-雅虔-31890869-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="虔瑜伽 CHANYOGA 31901887 41">
+        <td class="th"><img src="assets/tm/31901887.jpg" alt="虔瑜伽 CHANYOGA 商标注册证" loading="lazy"></td>
+        <td class="nm">虔瑜伽 CHANYOGA</td>
+        <td class="cls">41</td>
+        <td class="reg">31901887</td>
+        <td class="dt">2029-03-20</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC41%E7%B1%BB-%E8%99%94%E7%91%9C%E4%BC%BD%20CHANYOGA-31901887.pdf" data-local="../trademark/注册证/第41类-虔瑜伽 CHANYOGA-31901887.pdf">证书 PDF</a> <span class="dash">—</span></td>
+      </tr>
+      <tr data-k="待核 31901908 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">31901908</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-31901908-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-31901908-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="CHANI 31905260 43">
+        <td class="th"><img src="assets/tm/31905260.jpg" alt="CHANI 商标注册证" loading="lazy"></td>
+        <td class="nm">CHANI</td>
+        <td class="cls">43</td>
+        <td class="reg">31905260</td>
+        <td class="dt">2029-03-20</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC43%E7%B1%BB-CHANI-31905260.pdf" data-local="../trademark/注册证/第43类-CHANI-31905260.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC43%E7%B1%BB-CHANI-31905260-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第43类-CHANI-31905260-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="CHAN YOGA 图形 32522839 27">
+        <td class="th"><img src="assets/tm/32522839.jpg" alt="CHAN YOGA 图形 商标注册证" loading="lazy"></td>
+        <td class="nm">CHAN YOGA 图形</td>
+        <td class="cls">27</td>
+        <td class="reg">32522839</td>
+        <td class="dt">2029-04-06</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC27%E7%B1%BB-CHAN%20YOGA%20%E5%9B%BE%E5%BD%A2-32522839.pdf" data-local="../trademark/注册证/第27类-CHAN YOGA 图形-32522839.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC27%E7%B1%BB-CHAN%20YOGA%20%E5%9B%BE%E5%BD%A2-32522839-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第27类-CHAN YOGA 图形-32522839-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="CHAN YOGA 图形 32526013 28">
+        <td class="th"><img src="assets/tm/32526013.jpg" alt="CHAN YOGA 图形 商标注册证" loading="lazy"></td>
+        <td class="nm">CHAN YOGA 图形</td>
+        <td class="cls">28</td>
+        <td class="reg">32526013</td>
+        <td class="dt">2029-04-06</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC28%E7%B1%BB-CHAN%20YOGA%20%E5%9B%BE%E5%BD%A2-32526013.pdf" data-local="../trademark/注册证/第28类-CHAN YOGA 图形-32526013.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC28%E7%B1%BB-CHAN%20YOGA%20%E5%9B%BE%E5%BD%A2-32526013-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第28类-CHAN YOGA 图形-32526013-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 32545953 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">32545953</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-32545953-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-32545953-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="selfNinet 34118992 41">
+        <td class="th"><img src="assets/tm/34118992.jpg" alt="selfNinet 商标注册证" loading="lazy"></td>
+        <td class="nm">selfNinet</td>
+        <td class="cls">41</td>
+        <td class="reg">34118992</td>
+        <td class="dt">2029-03-20</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC41%E7%B1%BB-selfNinet-34118992.pdf" data-local="../trademark/注册证/第41类-selfNinet-34118992.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC41%E7%B1%BB-selfNinet-34118992-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第41类-selfNinet-34118992-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 34125889 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">34125889</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-34125889-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-34125889-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 34201314 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">34201314</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-34201314-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-34201314-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 36501065 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">36501065</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-36501065-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-36501065-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 36541077 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">36541077</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-36541077-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-36541077-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="虔鹿 CHANNINE 36571401 12">
+        <td class="th"><img src="assets/tm/36571401.jpg" alt="虔鹿 CHANNINE 商标注册证" loading="lazy"></td>
+        <td class="nm">虔鹿 CHANNINE</td>
+        <td class="cls">12</td>
+        <td class="reg">36571401</td>
+        <td class="dt">2029-03-16</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC12%E7%B1%BB-%E8%99%94%E9%B9%BF%20CHANNINE-36571401.pdf" data-local="../trademark/注册证/第12类-虔鹿 CHANNINE-36571401.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC12%E7%B1%BB-%E8%99%94%E9%B9%BF%20CHANNINE-36571401-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第12类-虔鹿 CHANNINE-36571401-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="图形 · 水滴 36694549 42">
+        <td class="th"><img src="assets/tm/36694549.jpg" alt="图形 · 水滴 商标注册证" loading="lazy"></td>
+        <td class="nm">图形 · 水滴</td>
+        <td class="cls">42</td>
+        <td class="reg">36694549</td>
+        <td class="dt">2029-02-27</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC42%E7%B1%BB-%E5%9B%BE%E5%BD%A2%C2%B7%E6%B0%B4%E6%BB%B4-36694549.pdf" data-local="../trademark/注册证/第42类-图形·水滴-36694549.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC42%E7%B1%BB-%E5%9B%BE%E5%BD%A2%C2%B7%E6%B0%B4%E6%BB%B4-36694549-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第42类-图形·水滴-36694549-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="虔念瑜伽 CHANNINE YOGA 37604029 25">
+        <td class="th"><img src="assets/tm/37604029.jpg" alt="虔念瑜伽 CHANNINE YOGA 商标注册证" loading="lazy"></td>
+        <td class="nm">虔念瑜伽 CHANNINE YOGA</td>
+        <td class="cls">25</td>
+        <td class="reg">37604029</td>
+        <td class="dt">2029-12-30</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC25%E7%B1%BB-%E8%99%94%E5%BF%B5%E7%91%9C%E4%BC%BD%20CHANNINE%20YOGA-37604029.pdf" data-local="../trademark/注册证/第25类-虔念瑜伽 CHANNINE YOGA-37604029.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC25%E7%B1%BB-%E8%99%94%E5%BF%B5%E7%91%9C%E4%BC%BD%20CHANNINE%20YOGA-37604029-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第25类-虔念瑜伽 CHANNINE YOGA-37604029-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="简念 37966528 41">
+        <td class="th"><img src="assets/tm/37966528.jpg" alt="简念 商标注册证" loading="lazy"></td>
+        <td class="nm">简念</td>
+        <td class="cls">41</td>
+        <td class="reg">37966528</td>
+        <td class="dt">2029-01-13</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC41%E7%B1%BB-%E7%AE%80%E5%BF%B5-37966528.pdf" data-local="../trademark/注册证/第41类-简念-37966528.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC41%E7%B1%BB-%E7%AE%80%E5%BF%B5-37966528-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第41类-简念-37966528-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="POSSIBLE 38534569 25">
+        <td class="th"><img src="assets/tm/38534569.jpg" alt="POSSIBLE 商标注册证" loading="lazy"></td>
+        <td class="nm">POSSIBLE</td>
+        <td class="cls">25</td>
+        <td class="reg">38534569</td>
+        <td class="dt">2029-04-20</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC25%E7%B1%BB-POSSIBLE-38534569.pdf" data-local="../trademark/注册证/第25类-POSSIBLE-38534569.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC25%E7%B1%BB-POSSIBLE-38534569-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第25类-POSSIBLE-38534569-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 38540886 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">38540886</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-38540886-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-38540886-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 39872559 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">39872559</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-39872559-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-39872559-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="Life Scale 生命刻度 40998522 14">
+        <td class="th"><img src="assets/tm/40998522.jpg" alt="Life Scale 生命刻度 商标注册证" loading="lazy"></td>
+        <td class="nm">Life Scale 生命刻度</td>
+        <td class="cls">14</td>
+        <td class="reg">40998522</td>
+        <td class="dt">2029-06-06</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC14%E7%B1%BB-Life%20Scale%20%E7%94%9F%E5%91%BD%E5%88%BB%E5%BA%A6-40998522.pdf" data-local="../trademark/注册证/第14类-Life Scale 生命刻度-40998522.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC14%E7%B1%BB-Life%20Scale%20%E7%94%9F%E5%91%BD%E5%88%BB%E5%BA%A6-40998522-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第14类-Life Scale 生命刻度-40998522-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="POSSBLE 42027633 35">
+        <td class="th"><img src="assets/tm/42027633.jpg" alt="POSSBLE 商标注册证" loading="lazy"></td>
+        <td class="nm">POSSBLE</td>
+        <td class="cls">35</td>
+        <td class="reg">42027633</td>
+        <td class="dt">2029-06-13</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC35%E7%B1%BB-POSSBLE-42027633.pdf" data-local="../trademark/注册证/第35类-POSSBLE-42027633.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC35%E7%B1%BB-POSSBLE-42027633-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第35类-POSSBLE-42027633-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="乔忠乾 46922256 41">
+        <td class="th"><img src="assets/tm/46922256.jpg" alt="乔忠乾 商标注册证" loading="lazy"></td>
+        <td class="nm">乔忠乾</td>
+        <td class="cls">41</td>
+        <td class="reg">46922256</td>
+        <td class="dt">2031-02-06</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC41%E7%B1%BB-%E4%B9%94%E5%BF%A0%E4%B9%BE-46922256.pdf" data-local="../trademark/注册证/第41类-乔忠乾-46922256.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC41%E7%B1%BB-%E4%B9%94%E5%BF%A0%E4%B9%BE-46922256-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第41类-乔忠乾-46922256-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="龍宇泰 46935205 41">
+        <td class="th"><img src="assets/tm/46935205.jpg" alt="龍宇泰 商标注册证" loading="lazy"></td>
+        <td class="nm">龍宇泰</td>
+        <td class="cls">41</td>
+        <td class="reg">46935205</td>
+        <td class="dt">2031-03-13</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC41%E7%B1%BB-%E9%BE%8D%E5%AE%87%E6%B3%B0-46935205.pdf" data-local="../trademark/注册证/第41类-龍宇泰-46935205.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC41%E7%B1%BB-%E9%BE%8D%E5%AE%87%E6%B3%B0-46935205-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第41类-龍宇泰-46935205-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="空之屋 48006785 43">
+        <td class="th"><img src="assets/tm/48006785.jpg" alt="空之屋 商标注册证" loading="lazy"></td>
+        <td class="nm">空之屋</td>
+        <td class="cls">43</td>
+        <td class="reg">48006785</td>
+        <td class="dt">2031-03-14</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC43%E7%B1%BB-%E7%A9%BA%E4%B9%8B%E5%B1%8B-48006785.pdf" data-local="../trademark/注册证/第43类-空之屋-48006785.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC43%E7%B1%BB-%E7%A9%BA%E4%B9%8B%E5%B1%8B-48006785-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第43类-空之屋-48006785-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="SciDr Qiao 57325671 5">
+        <td class="th"><img src="assets/tm/57325671.jpg" alt="SciDr Qiao 商标注册证" loading="lazy"></td>
+        <td class="nm">SciDr Qiao</td>
+        <td class="cls">5</td>
+        <td class="reg">57325671</td>
+        <td class="dt">2031-01-20</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC5%E7%B1%BB-SciDr%20Qiao-57325671.pdf" data-local="../trademark/注册证/第5类-SciDr Qiao-57325671.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC5%E7%B1%BB-SciDr%20Qiao-57325671-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第5类-SciDr Qiao-57325671-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 57325962 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">57325962</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-57325962-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-57325962-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 57326170 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">57326170</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-57326170-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-57326170-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="SciDr Qiao 57330958 3">
+        <td class="th"><img src="assets/tm/57330958.jpg" alt="SciDr Qiao 商标注册证" loading="lazy"></td>
+        <td class="nm">SciDr Qiao</td>
+        <td class="cls">3</td>
+        <td class="reg">57330958</td>
+        <td class="dt">2031-01-20</td>
+        <td class="lf"><a class="mini" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E6%B3%A8%E5%86%8C%E8%AF%81/%E7%AC%AC3%E7%B1%BB-SciDr%20Qiao-57330958.pdf" data-local="../trademark/注册证/第3类-SciDr Qiao-57330958.pdf">证书 PDF</a> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC3%E7%B1%BB-SciDr%20Qiao-57330958-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第3类-SciDr Qiao-57330958-变更证明.pdf">变更证明</a></td>
+      </tr>
+      <tr data-k="待核 57332477 —">
+        <td class="th"><span class="none">无</span></td>
+        <td class="nm">待核</td>
+        <td class="cls">—</td>
+        <td class="reg">57332477</td>
+        <td class="dt">—</td>
+        <td class="lf"><span class="dash">—</span> <a class="mini ghost" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/trademark/%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E/%E7%AC%AC%E5%BE%85%E6%A0%B8%E7%B1%BB-%E5%BE%85%E6%A0%B8-57332477-%E5%8F%98%E6%9B%B4%E8%AF%81%E6%98%8E.pdf" data-local="../trademark/变更证明/第待核类-待核-57332477-变更证明.pdf">变更证明</a></td>
+      </tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px">
+      标注「待核」者，原始档案中仅存《注册商标变更证明》，证面未载商标名称与类别，注册证原件待补。
+    </p>
+  </div>
+</section>
+
+<section id="rules">
+  <div class="wrap">
+    <div class="sec-head"><h2>使用规范</h2><p>适用于全部 16 个标识</p></div>
+    <div class="two">
+      <div class="rule yes">
+        <h3>宜</h3>
+        <ul>
+          <li>优先使用 .ai 源文件，按等比缩放，不描边、不加投影。</li>
+          <li>四周留白不小于标识高度的 1/4。</li>
+          <li>单色场景可用纯黑或纯白反白版，保持图形完整。</li>
+          <li>圆徽类标识最小使用宽度 18 mm，小于此尺寸改用图形标。</li>
+        </ul>
+      </div>
+      <div class="rule no">
+        <h3>忌</h3>
+        <ul>
+          <li>改色：不得用未列出的颜色替换主色。</li>
+          <li>变形：不得拉伸、压扁或旋转非 90° 倍数。</li>
+          <li>拆件：圆徽中的环、字、主形不得单独拆出重组。</li>
+          <li>叠加：不得在花纹、照片或渐变底上直接压印。</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== 版式 ===== -->
-<section class="wrap">
-  <h2>版式四层</h2>
-  <div class="anatomy">
-    <div class="anat"><em>01</em><strong>外环</strong><span>中文环绕于上，英文环绕于下，细双圈分隔。</span></div>
-    <div class="anat"><em>02</em><strong>内圆</strong><span>莲瓣托举主形，为院徽核心符号。</span></div>
-    <div class="anat"><em>03</em><strong>年份</strong><span>正中下方标注 SINCE 2017。</span></div>
-    <div class="anat"><em>04</em><strong>院名</strong><span>书法体全称，2024 版下附双横线。</span></div>
-  </div>
-</section>
-
-<!-- ===== 下载 ===== -->
-<section id="download" class="wrap">
-  <h2>文件下载</h2>
-  <table class="dl-table">
-    <thead>
-      <tr><th><span>文件</span></th><th><span>说明</span></th><th><span>大小</span></th><th><span>格式</span></th></tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="fname"><a href="assets/qiannian-logo-deep.ai" download>虔念行修瑜伽学院-logo-墨绿版.ai</a></span></td>
-        <td><span>院徽矢量源文件，PDF 兼容，可直接编辑路径</span></td>
-        <td><span>1.78 MB</span></td>
-        <td><span class="tag">AI</span></td>
-      </tr>
-      <tr>
-        <td><span class="fname"><a href="assets/qiannian-logo-vivid.ai" download>虔念行修瑜伽学院-logo-2024鲜绿版.ai</a></span></td>
-        <td><span>2024 改色版矢量源文件</span></td>
-        <td><span>1.39 MB</span></td>
-        <td><span class="tag">AI</span></td>
-      </tr>
-      <tr>
-        <td><span class="fname"><a href="assets/preview-deep.png" download>预览-墨绿版.png</a></span></td>
-        <td><span>180 dpi 位图预览</span></td>
-        <td><span>177 KB</span></td>
-        <td><span class="tag">PNG</span></td>
-      </tr>
-      <tr>
-        <td><span class="fname"><a href="assets/preview-vivid.png" download>预览-2024鲜绿版.png</a></span></td>
-        <td><span>180 dpi 位图预览</span></td>
-        <td><span>188 KB</span></td>
-        <td><span class="tag">PNG</span></td>
-      </tr>
-      <tr>
-        <td><span class="fname"><a href="assets/seal-2021.jpg" download>参考预览-院徽.jpg</a></span></td>
-        <td><span>2021 年旧导出图，仅院徽、无院名字样</span></td>
-        <td><span>1.92 MB</span></td>
-        <td><span class="tag">JPG</span></td>
-      </tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- ===== 使用规范 ===== -->
-<section id="rules" class="wrap">
-  <h2>使用规范</h2>
-  <div class="rules">
-    <div class="rule-col">
-      <h3>宜</h3>
-      <ul>
-        <li>组合标整体等比缩放，外环与院名保持原有相对比例</li>
-        <li>证书、牌匾等正式物料用墨绿版</li>
-        <li>屏幕、户外、展会物料用 2024 鲜绿版</li>
-        <li>深底使用另出反白稿，保持图形笔画的通透</li>
-      </ul>
-    </div>
-    <div class="rule-col no">
-      <h3>忌</h3>
-      <ul>
-        <li>拆开外环中英文单独使用</li>
-        <li>直接反相原稿冒充反白稿</li>
-        <li>印刷直径小于 12 mm 仍用完整组合标</li>
-        <li>拉伸压扁、加描边或改色</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 页脚 ===== -->
 <footer>
-  <div class="wrap foot-grid">
-    <div class="foot-notice">
-      <strong>权利声明</strong><br>
-      「虔念行修瑜伽学院」「CHANNINE PRACTICE YOGA ACADEMY」名称、院徽图形及本页全部文件，均为权利人所有的商标与品牌资产，保留一切权利。未经书面许可，不得复制、修改、再分发或用于商业标识。<br>
-      本页公开仅为品牌物料归档与协作便利，不构成任何使用授权。<br>
-      权利人：上海念虔文化传播有限公司
-    </div>
-    <div class="foot-mark"><span>SINCE 2017</span></div>
+  <div class="wrap">
+    <p><b>权利人</b>　上海念虔文化传播有限公司</p>
+    <p>本库所含标识、商标图样与证书扫描件，版权与商标专用权归权利人所有，保留一切权利。未经书面许可，不得复制、修改、再许可或用于商业用途。仓库不适用开源许可。</p>
+    <p style="margin-top:18px">矢量源文件位于仓库 <code>logo/</code>，商标文件位于 <code>trademark/</code>。</p>
   </div>
 </footer>
 
+<div class="toast" id="toast">已复制</div>
+
 <script>
-  // 色值复制
-  document.querySelectorAll('.copy').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var hex = btn.getAttribute('data-hex');
-      var done = function(){ btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = '复制'; }, 1400); };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(hex).then(done).catch(function(){ fallback(hex, done); });
-      } else {
-        fallback(hex, done);
-      }
+(function () {
+  // 本地打开（file://）时把下载链接切回相对路径
+  if (location.protocol === "file:") {
+    document.querySelectorAll("[data-local]").forEach(function (a) {
+      a.setAttribute("href", a.getAttribute("data-local"));
     });
-  });
-  function fallback(text, cb){
-    var ta = document.createElement('textarea');
-    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
-    document.body.appendChild(ta); ta.select();
-    try { document.execCommand('copy'); cb(); } catch(e) {}
-    document.body.removeChild(ta);
   }
+
+  var toast = document.getElementById("toast"), tid;
+  function say(msg) {
+    toast.textContent = msg; toast.classList.add("on");
+    clearTimeout(tid); tid = setTimeout(function () { toast.classList.remove("on"); }, 1400);
+  }
+  document.addEventListener("click", function (e) {
+    var c = e.target.closest(".chip");
+    if (!c) return;
+    var hex = c.getAttribute("data-c");
+    var done = function () { say("已复制 " + hex); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(hex).then(done, function () { say(hex); });
+    } else {
+      var t = document.createElement("textarea");
+      t.value = hex; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); done(); } catch (err) { say(hex); }
+      document.body.removeChild(t);
+    }
+  });
+
+  var q = document.getElementById("q"), tb = document.getElementById("tb"), cnt = document.getElementById("cnt");
+  var rows = Array.prototype.slice.call(tb.rows);
+  q.addEventListener("input", function () {
+    var k = q.value.trim().toLowerCase(), n = 0;
+    rows.forEach(function (r) {
+      var hit = !k || r.getAttribute("data-k").toLowerCase().indexOf(k) > -1;
+      r.style.display = hit ? "" : "none";
+      if (hit) n++;
+    });
+    cnt.textContent = "共 " + n + " 件";
+  });
+})();
 </script>
 </body>
 </html>
