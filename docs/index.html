@@ -107,6 +107,15 @@
   .no li::marker { color:#c0392b; }
 
   footer { padding:52px 0 72px; font-size:13px; color:var(--muted); }
+  .dlband { display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap;
+             background:#fff; border:1px solid var(--line); border-left:3px solid var(--deep);
+             padding:22px 24px; margin-bottom:34px; }
+  .dlband h4 { margin:0 0 6px; font-size:16px; font-family:"Songti SC","Source Han Serif SC",serif;
+                letter-spacing:.02em; color:var(--ink); }
+  .dlband p { margin:0; font-size:12.5px; line-height:1.7; color:#5a554c; max-width:430px; }
+  .dlbtn { flex:none; background:var(--deep); color:#fff; text-decoration:none; font-size:13px;
+            padding:11px 26px; border-radius:2px; letter-spacing:.06em; }
+  .dlbtn:hover { background:var(--vivid); }
   footer b { color:var(--ink); font-weight:600; }
   .toast { position:fixed; left:50%; bottom:34px; transform:translateX(-50%) translateY(12px); background:var(--deep); color:#fff;
             font-size:13px; padding:9px 18px; border-radius:3px; opacity:0; pointer-events:none; transition:.25s; }
@@ -771,6 +780,13 @@
 
 <footer>
   <div class="wrap">
+    <div class="dlband">
+      <div>
+        <h4>AI 文件图录 · 175 件</h4>
+        <p>品牌部全部 Illustrator 源文件的清点册：逐件编号、画板尺寸、色值、路径数与内容说明，40 页。</p>
+      </div>
+      <a class="dlbtn" href="catalog/ai-file-catalog-2026-12.pdf" target="_blank" rel="noopener">下载 PDF</a>
+    </div>
     <p><b>权利人</b>　上海念虔文化传播有限公司</p>
     <p>本库所含标识、商标图样与证书扫描件，版权与商标专用权归权利人所有，保留一切权利。未经书面许可，不得复制、修改、再许可或用于商业用途。仓库不适用开源许可。</p>
     <p style="margin-top:18px">矢量源文件位于仓库 <code>logo/</code>，商标文件位于 <code>trademark/</code>。</p>
