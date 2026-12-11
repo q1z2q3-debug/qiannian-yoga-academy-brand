@@ -4,7 +4,7 @@
 
 > 品牌页（在线浏览与下载）：https://q1z2q3-debug.github.io/qiannian-yoga-academy-brand/
 
-本库收录 16 个品牌标识的 Illustrator 原生矢量文件，以及 33 件注册商标证书。全部文件取自公司品牌资产盘，未做任何改动。
+本库收录 20 个品牌标识的 Illustrator 原生矢量文件、7 组备选变体，以及 33 件注册商标证书。全部文件取自公司品牌资产盘，未做任何改动。
 
 ## 主品牌
 
@@ -38,8 +38,26 @@
 | 虔念商习院 | 藏青圆徽，中英环绕 | `#1D2A75` | `logo/shangxiyuan.ai` |
 | 虔念旅修俱乐部 | 圆徽纪年 2018 | `#1D2A75` | `logo/lvxiu.ai` |
 | 虔鹿 CHANNINE | 榜书 + 英文 | `#000000` | `logo/qianlu.ai` |
+| 万立和创 WANLI TECH | 彩点树形，九色果实 | `#2B9DD1` `#3A237C` `#F1C11A` | `logo/wanlihechuang.ai` |
+| 虔念商修学院 | 商习院同名的学院版圆徽 | `#1D2A75` | `logo/shangxiuyuan.ai` |
+| SPARAlac | 衬线字标 + 五词释义 | `#231816` | `logo/sparalac.ai` |
+| 乔忠乾 · 龍宇泰 | 两件书法字标同页 | `#231816` | `logo/qiao-long.ai` |
 
 色值均由矢量填充本身提取（按面积加权取主色），非目测。
+
+## 备选与工艺稿
+
+同品牌的变体色版与版式稿，按场景取用，不替代主标。
+
+| 备选 | 说明 | 文件 |
+|---|---|---|
+| CHAN YOGA · 橙色方形 | 图形标橙色版，圆角方框 | `logo/alt-chanyoga-orange.ai` |
+| CHAN YOGA · 黑版方形 | 含「遇见自己 遇见美」 | `logo/alt-chanyoga-black.ai` |
+| 虔瑜伽 · 横版组合 | 绿圆徽 + 上海·虔瑜伽，适合门头 | `logo/alt-chanyoga-h.ai` |
+| 上海虔瑜伽 · 竖版 | 竖排黑字标 | `logo/alt-shanghai-chanyoga.ai` |
+| 虔设计 · 红棕字标 | 红棕大字 + CHAN·YOGA | `logo/alt-qiansheji.ai` |
+| 遇见自己 · 遇见美 | 竖版配虔瑜伽小章 | `logo/alt-yujian-me.ai` |
+| 虔文化符号体系 | 九枚圆形徽记 | `logo/alt-symbols.ai` |
 
 ## 商标
 
@@ -83,12 +101,13 @@
 ## 目录
 
 ```
-logo/               16 个标识的 .ai 源文件
+logo/               20 个标识与 7 组备选的 .ai 源文件
 preview/            院徽渲染预览
 trademark/注册证/    21 件商标注册证 PDF
 trademark/变更证明/  32 件注册商标变更证明 PDF
 docs/               品牌页（GitHub Pages，源 main:/docs）
 docs/assets/brands/ 各标识渲染预览
+docs/assets/alt/    备选变体预览
 docs/assets/tm/     商标证书缩略图
 ```
 
