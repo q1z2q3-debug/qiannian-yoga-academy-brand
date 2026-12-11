@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潤澤說 · 茶器组｜八件器物矢量源文件</title>
+<meta name="description" content="潤澤說茶器组八件器物设计源文件：菩提无碍壶、五蕴公道杯、自在般若烧水壶、舍利子空相无垢水洗、真言品茗杯、六欲茶筒六君子、12茶品因缘盒。">
+<style>
+  :root {
+    --ink:#1b1a17; --bg:#f8f6f1; --deep:#083D21; --vivid:#009944;
+    --line:#e3ded2; --muted:#7c7668; --card:#fff; --clay:#B03A2E;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body {
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif { font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",serif; }
+  a { color:var(--deep); }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 24px; }
+
+  header.top {
+    position:sticky; top:0; z-index:20; background:rgba(248,246,241,.92);
+    backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
+  }
+  header.top .wrap { display:flex; align-items:center; gap:24px; height:60px; }
+  .brandmark { display:flex; align-items:center; gap:10px; font-weight:600; letter-spacing:.06em; }
+  .brandmark .dot { width:10px; height:10px; border-radius:50%; background:var(--deep); }
+  nav { margin-left:auto; display:flex; gap:22px; font-size:14px; }
+  nav a { text-decoration:none; color:var(--muted); }
+  nav a:hover { color:var(--deep); }
+
+  .hero { padding:76px 0 40px; border-bottom:1px solid var(--line); }
+  .hero .kicker { font-size:13px; letter-spacing:.24em; color:var(--muted); text-transform:uppercase; }
+  .hero h1 { font-size:clamp(32px,5vw,52px); line-height:1.2; margin:16px 0 10px; letter-spacing:.02em; }
+  .hero .lede { font-size:17px; color:#4a463d; max-width:700px; }
+  .stats { display:flex; gap:44px; margin-top:36px; flex-wrap:wrap; }
+  .stats b { display:block; font-size:34px; font-weight:600; color:var(--deep); line-height:1.1; }
+  .stats em { font-style:normal; font-size:13px; color:var(--muted); letter-spacing:.1em; }
+
+  section { padding:64px 0; border-bottom:1px solid var(--line); }
+  .sec-head { display:flex; align-items:baseline; gap:16px; margin-bottom:28px; flex-wrap:wrap; }
+  .sec-head h2 { font-size:27px; margin:0; letter-spacing:.03em; }
+  .sec-head p { margin:0; color:var(--muted); font-size:14px; }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(268px,1fr)); gap:22px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:4px; display:flex; flex-direction:column; transition:box-shadow .25s, transform .25s; }
+  .card:hover { box-shadow:0 10px 30px rgba(8,61,33,.08); transform:translateY(-2px); }
+  .card-img { height:236px; display:flex; align-items:center; justify-content:center; padding:16px; border-bottom:1px solid var(--line); background:#fff; }
+  .card-img img { max-width:100%; max-height:100%; object-fit:contain; }
+  .card-body { padding:16px 18px 18px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .card-body h3 { margin:0; font-size:17px; letter-spacing:.02em; }
+  .tag { display:inline-block; font-size:11px; letter-spacing:.08em; color:var(--deep);
+         border:1px solid #cfe0d6; background:#f2f8f4; border-radius:2px; padding:1px 7px; }
+  .tag.warn { color:var(--clay); border-color:#f0d5cf; background:#fdf4f2; }
+  .card-body p { margin:0; font-size:13px; line-height:1.7; color:#5a554c; }
+  .dl { margin-top:auto; font-size:12.5px; text-decoration:none; color:var(--muted); border-top:1px dashed var(--line); padding-top:10px; }
+  .dl:hover { color:var(--deep); }
+  .meta { font-size:11.5px; color:#9a9384; letter-spacing:.02em; }
+
+  .note { background:#fff; border:1px solid var(--line); border-left:3px solid var(--clay); padding:20px 24px; border-radius:3px; }
+  .note p { margin:0 0 8px; font-size:14px; color:#4a463d; }
+  .note p:last-child { margin:0; }
+  .note b { color:var(--clay); }
+
+  footer { padding:48px 0 64px; color:var(--muted); font-size:13px; }
+  footer p { margin:0 0 6px; }
+  .dlband { display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap;
+            background:var(--deep); color:#fff; border-radius:4px; padding:24px 28px; margin-bottom:32px; }
+  .dlband h4 { margin:0 0 6px; font-size:16px; font-family:"Songti SC","Source Han Serif SC",serif; }
+  .dlband p { margin:0; font-size:12.5px; line-height:1.7; color:#c9d8cf; max-width:430px; }
+  .dlbtn { flex:none; background:var(--vivid); color:#fff; text-decoration:none; font-size:13px;
+           padding:11px 22px; border-radius:3px; letter-spacing:.05em; }
+  .dlbtn:hover { background:#00b04f; }
+
+  @media (max-width:720px) {
+    nav { gap:14px; font-size:13px; }
+    .stats { gap:28px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brandmark"><span class="dot"></span>虔念 · 品牌资产库</div>
+    <nav>
+      <a href="index.html#academy">主品牌</a>
+      <a href="index.html#brands">子品牌</a>
+      <a href="index.html#alt">备选</a>
+      <a href="index.html#trademark">商标</a>
+      <a href="index.html#rules">规范</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <p class="kicker">Runzeshuo · Tea Ware Set</p>
+  <h1>八件茶器，<br>一套文脉。</h1>
+  <p class="lede">2024-08-22 建立的一整套茶器物设计稿，覆盖壶、公道杯、烧水壶、水洗、品茗杯、茶筒与茶盒。全部为 Illustrator 原生矢量，A4 版心 595×842pt，可无损放大、可直接改色改字上器。</p>
+  <div class="stats">
+    <div><b>8</b><em>器物源文件</em></div>
+    <div><b>1</b><em>真正的茶壶图形</em></div>
+    <div><b>595×842</b><em>画板（pt）</em></div>
+    <div><b>.ai</b><em>无 SVG / EPS 版本</em></div>
+  </div>
+</div>
+
+<section>
+  <div class="sec-head">
+    <h2>器物总览</h2>
+    <p>顺次为壶—公道—煮水—水洗—品饮—收纳—茶盒</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/puti-wuai-hu.png" alt="菩提无碍壶"></div>
+      <div class="card-body">
+        <span class="tag">茶壶 · 实体图形</span>
+        <h3>菩提无碍壶</h3>
+        <p>全组唯一真正的器物画稿：黑色壶身剪影，壶腹题「菩提壺」，下压红橙托底，右侧榜书「菩提無礙壺」。7 条矢量路径，造型极简，适合直接上器或做贴花。</p>
+        <div class="meta">1.22 MB · 7 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/puti-hu.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/wuyun-gongdao-bei.png" alt="五蕴公道杯"></div>
+      <div class="card-body">
+        <span class="tag warn">文为主 · 器为辅</span>
+        <h3>五蕴公道杯</h3>
+        <p>上方一只缠枝线框图标，下方「色受想行识」五栏竖排释义，形式上更接近器物铭文牌而非杯形画稿。杯形目前缺席，可按菩提壶器形补绘一版。</p>
+        <div class="meta">1.21 MB · 11 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/wuyun-gongdaobei.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/zizai-banruo-shaoshui-hu.png" alt="自在般若烧水壶"></div>
+      <div class="card-body">
+        <span class="tag">煮水 · 线稿</span>
+        <h3>自在般若烧水壶</h3>
+        <p>烧水壶侧视线稿，壶旁九宫格填「若集苦灭道」，与菩提壶同一套铭文语言，适合成对出器。</p>
+        <div class="meta">1.29 MB · 52 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/zizai-shaoshuihu.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/shelizi-shuixi.png" alt="舍利子空相无垢水洗"></div>
+      <div class="card-body">
+        <span class="tag">水洗 · 轮廓</span>
+        <h3>舍利子空相无垢水洗</h3>
+        <p>水洗（钵）轮廓，下挂四枚长方印：不生不灭、不垢不净、不增不减、无垢水洗。</p>
+        <div class="meta">1.22 MB · 13 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/shelizi-shuixi.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/zhenyan-pinming-bei.png" alt="真言品茗杯"></div>
+      <div class="card-body">
+        <span class="tag">品饮 · 双杯制式</span>
+        <h3>真言品茗杯</h3>
+        <p>两只杯：一只真言，一只大悲咒，竖排咒文绕杯身排布，适合做杯壁转印。</p>
+        <div class="meta">1.22 MB · 5 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/zhenyan-pinmingbei.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/liuyu-chatong.png" alt="六欲茶筒六君子"></div>
+      <div class="card-body">
+        <span class="tag">收纳 · 十八界表</span>
+        <h3>六欲茶筒六君子</h3>
+        <p>六根（眼耳鼻舌身意）× 六尘 × 六识 的十八界表，对应茶筒六件套的分件与次序。</p>
+        <div class="meta">1.23 MB · 13 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/liuyu-chatong.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/shi-er-chapin.png" alt="12茶品因缘盒"></div>
+      <div class="card-body">
+        <span class="tag">茶盒 · 十二因缘</span>
+        <h3>12 茶品因缘盒</h3>
+        <p>十二因缘圆环居中，十二款茶名放射排布：正山小种、岩茶、蒙顶黄芽、君山银针、霍山黄芽、白毫银针、安吉白茶、安化黑茶、普洱、滇红等。</p>
+        <div class="meta">1.19 MB · 13 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/shier-chapin.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-img"><img src="assets/tea/runzeshuo-ip.png" alt="潤澤說 IP 标"></div>
+      <div class="card-body">
+        <span class="tag">IP · 附属</span>
+        <h3>潤澤說 IP 标</h3>
+        <p>同目录附属件：潤澤說圆标，橙底暗红块，非茶器本体，随组一并归档以便成套调用。</p>
+        <div class="meta">1.24 MB · 24 路径</div>
+        <a class="dl" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/raw/main/tea/runzeshuo-ip.ai">下载 .ai →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="sec-head">
+    <h2>关于这套稿子</h2>
+    <p>使用前请先读这三条</p>
+  </div>
+  <div class="note">
+    <p><b>一、只有一把壶是画的。</b>八件里 <b>菩提无碍壶</b> 是完整器物图形，其余多为「文为主、器为辅」的版式稿——五蕴公道杯尤其如此，页面里没有杯子。若要做公道杯实物，需要补绘杯形。</p>
+    <p><b>二、没有 SVG。</b>源目录下无 .svg / .eps / .cdr，仅 .ai。需要网页或印刷用，请从 Illustrator 导出。</p>
+    <p><b>三、画板即 A4。</b>各件均以 595×842pt 竖版 A4 为画板，图形按印刷开纸预留了出血与落位，直接输出前请核对裁切。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="dlband">
+      <div>
+        <h4>整组打包下载</h4>
+        <p>八件 .ai 源文件 + 700px 渲染预览，共 20.3 MB，本地解压即用。</p>
+      </div>
+      <a class="dlbtn" href="https://github.com/q1z2q3-debug/qiannian-yoga-academy-brand/releases/latest" target="_blank" rel="noopener">查看 Release</a>
+    </div>
+    <p>源目录：H:\润泽照片\润泽说\　｜　建立日期 2024-08-22</p>
+    <p>上海念虔文化传播有限公司 · 品牌资产库　｜　<a href="index.html">返回品牌总览</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
